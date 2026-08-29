@@ -1,0 +1,18 @@
+[package]
+name = "gear_os2"
+version = "0.1.0"
+edition = "2024"
+authors = ["Shubhanshu Chadha <shubhanshuchadha@gmail.com>"]
+
+[dependencies]
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+
+[[bin]]
+name = "gear_os2"
+test = false
+bench = false
