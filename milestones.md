@@ -1,6 +1,6 @@
-v0.1  Boots
-v0.2  Prints text
-v0.3  Serial logging
+v0.1  Boots - complete
+v0.2  Prints text - complete
+v0.3  Serial logging - in progress
 v0.4  GDT + IDT
 v0.5  CPU exceptions
 v0.6  Hardware interrupts
